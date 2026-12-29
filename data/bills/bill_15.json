@@ -1,0 +1,116 @@
+{
+  "store": {
+    "name": "ABC Super Market",
+    "address": "12 Market Road, Sample City",
+    "gstin": "29ABCDE1234F1Z5"
+  },
+  "invoice_no": "INV-015",
+  "date": "2026-12-16",
+  "items": [
+    {
+      "name": "Rice",
+      "qty": "2",
+      "rate": "44.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Sugar",
+      "qty": "3",
+      "rate": "55.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Tea",
+      "qty": "4",
+      "rate": "66.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Soap",
+      "qty": "1",
+      "rate": "77.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Oil",
+      "qty": "2",
+      "rate": "88.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Flour",
+      "qty": "3",
+      "rate": "99.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Salt",
+      "qty": "4",
+      "rate": "20.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Milk",
+      "qty": "1",
+      "rate": "31.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Rice",
+      "qty": "2",
+      "rate": "42.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Sugar",
+      "qty": "3",
+      "rate": "53.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Tea",
+      "qty": "4",
+      "rate": "64.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Soap",
+      "qty": "1",
+      "rate": "75.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Oil",
+      "qty": "2",
+      "rate": "86.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Flour",
+      "qty": "3",
+      "rate": "97.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Salt",
+      "qty": "4",
+      "rate": "18.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "store": {
+    "name": "ABC Super Market",
+    "address": "12 Market Road, Sample City",
+    "gstin": "29ABCDE1234F1Z5"
+  },
+  "invoice_no": "INV-011",
+  "date": "2026-12-12",
+  "items": [
+    {
+      "name": "Oil",
+      "qty": "2",
+      "rate": "106.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Flour",
+      "qty": "3",
+      "rate": "27.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Salt",
+      "qty": "4",
+      "rate": "38.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Milk",
+      "qty": "1",
+      "rate": "49.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Rice",
+      "qty": "2",
+      "rate": "60.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Sugar",
+      "qty": "3",
+      "rate": "71.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Tea",
+      "qty": "4",
+      "rate": "82.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Soap",
+      "qty": "1",
+      "rate": "93.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Oil",
+      "qty": "2",
+      "rate": "104.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Flour",
+      "qty": "3",
+      "rate": "25.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Salt",
+      "qty": "4",
+      "rate": "36.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Node.js
+node_modules/
+
+# Generated benchmark outputs
+output/
+results/*.csv
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Licensed third-party font (do not redistribute without permission)
+assets/GoleStandard_PUA.ttf
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db

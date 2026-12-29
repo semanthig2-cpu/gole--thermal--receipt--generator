@@ -1,0 +1,39 @@
+{
+  "store": {
+    "name": "ABC Super Market",
+    "address": "12 Market Road, Sample City",
+    "gstin": "29ABCDE1234F1Z5"
+  },
+  "invoice_no": "INV-004",
+  "date": "2026-12-05",
+  "items": [
+    {
+      "name": "Flour",
+      "qty": "2",
+      "rate": "57.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Salt",
+      "qty": "3",
+      "rate": "68.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Milk",
+      "qty": "4",
+      "rate": "79.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    },
+    {
+      "name": "Rice",
+      "qty": "1",
+      "rate": "90.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    }
+  ]
+}

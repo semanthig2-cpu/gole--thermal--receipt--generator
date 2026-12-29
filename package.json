@@ -1,0 +1,10 @@
+{
+  "name": "gole-thermal-receipt-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@esetu-solutions/gole-number-system-fonts": "^1.0.2",
+    "@gole-number-system/gole-core": "1.0.0"
+  }
+}

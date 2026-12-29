@@ -1,0 +1,18 @@
+{
+  "store": {
+    "name": "ABC Super Market",
+    "address": "12 Market Road, Sample City",
+    "gstin": "29ABCDE1234F1Z5"
+  },
+  "invoice_no": "INV-001",
+  "date": "2026-12-02",
+  "items": [
+    {
+      "name": "Tea",
+      "qty": "2",
+      "rate": "36.00",
+      "cgst_rate": "2.5",
+      "sgst_rate": "2.5"
+    }
+  ]
+}
